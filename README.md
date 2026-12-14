@@ -1,4 +1,4 @@
-# Project Title
+# Unofficial Lightburn Exporter Library for Python
 
 - Author: [Richard McQuiston](mailto:richard.mcquiston01@gmail.com)
 - Website: https://richardmcquiston.com/
@@ -10,6 +10,10 @@
 | [Overview](#overview) | [Getting Started](#getting-started) | [Buy Me a Coffee](#buy-me-a-coffee) | [License](#license) | [Copyright](#copyright) |
 
 ## Overview
+
+Unofficial Python package for writing Lightburn compatible files.  Replicates functionality available in the @richardmcquiston01/unofficial-lb-writer TypeScript package.
+
+@richardmcquiston01/unofficial-lb-writer GitHub - https://github.com/RichardMcQuiston01/unofficial-lb-writer
 
 [Back to Top](#table-of-contents)
 
