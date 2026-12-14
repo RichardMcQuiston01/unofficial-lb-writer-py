@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# CodeRabbit reviews PRs into the default branch (main) by default. Feature
+# PRs target dev (see the git-workflow skill), so add the long-lived branches.
+reviews:
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - "^dev$"
+      - "^staging$"
