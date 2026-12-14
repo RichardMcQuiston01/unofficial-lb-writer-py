@@ -7,7 +7,7 @@
 
 ## Table of Contents
 
-| [Overview](#overview) | [Getting Started](#getting-started) | [Buy Me a Coffee](#buy-me-a-coffee) | [License](#license) | [Copyright](#copyright) |
+| [Overview](#overview) | [Getting Started](#getting-started) | [Plan](./PLAN.md) | [Buy Me a Coffee](#buy-me-a-coffee) | [License](#license) | [Copyright](#copyright) |
 
 ## Overview
 

@@ -1,9 +1,6 @@
 {
-  "id": 21214198,
   "name": "protect-dev",
   "target": "branch",
-  "source_type": "Repository",
-  "source": "RichardMcQuiston01/html-to-lvgl",
   "enforcement": "active",
   "conditions": {
     "ref_name": {
