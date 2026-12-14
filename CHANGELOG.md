@@ -8,6 +8,14 @@ uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- Project scaffold: `pyproject.toml` (hatchling, version read from
+  `__init__.py`), `uv.lock`, ruff, mypy strict, pytest with 100% branch
+  coverage, and an empty typed package (`py.typed`).
+- CI workflow: lint and type check, tests on Python 3.10 to 3.14, a
+  package build with `twine check` and a wheel import test, and the
+  `CI passed` gate job that the `main` ruleset requires.
+- `.coderabbit.yaml` so CodeRabbit also reviews PRs into `dev` and
+  `staging`.
 - `PLAN.md`, the plan for porting the TypeScript package to Python.
 - `ROADMAP.md` phase tracker, which replaces the empty placeholder.
 - `CLAUDE.md` with the project overview, decisions and conventions.

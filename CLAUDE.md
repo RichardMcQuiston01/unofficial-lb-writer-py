@@ -27,6 +27,20 @@ which phase is in progress.
 - Functions raise `ValueError` subclasses with messages that name the
   operation and the bad value, where the TS package throws.
 
+## Commands
+
+```bash
+uv sync                       # create .venv with dev dependencies
+uv run ruff check             # lint
+uv run ruff format            # format
+uv run mypy                   # strict type check of src and tests
+uv run pytest --cov           # tests; coverage must stay at 100%
+uv build                      # sdist and wheel into dist/
+```
+
+CI (`.github/workflows/ci.yml`) runs the same commands. Actions are
+pinned to commit SHAs with the version in a comment.
+
 ## Repository Conventions
 
 - Style: follow the `python-style` skill (PEP 8, ruff, 88 columns, full type

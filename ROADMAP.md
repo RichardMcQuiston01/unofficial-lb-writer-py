@@ -7,8 +7,8 @@ The full plan, with each phase and the checks that mark it done, is in
 
 | #   | Phase              | Status      |
 | --- | ------------------ | ----------- |
-| 0   | Repo housekeeping  | In progress |
-| 1   | Scaffold           | Not started |
+| 0   | Repo housekeeping  | Done        |
+| 1   | Scaffold           | In progress |
 | 2   | Core modules       | Not started |
 | 3   | Shapes and builder | Not started |
 | 4   | Substitution       | Not started |
