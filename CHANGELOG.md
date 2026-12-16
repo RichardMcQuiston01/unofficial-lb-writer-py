@@ -8,6 +8,19 @@ uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- `matrix` module: `Mat`, `IDENTITY`, `multiply`, `translation`,
+  `rotation`, `flip_y_matrix` and `apply_to_point`, ported from the
+  TypeScript package.
+- `xml` module: `escape_xml`, `fmt` and `xform`. `fmt` matches JavaScript's
+  `Number(value.toFixed(5)).toString()` exactly: a tie rounds away from
+  zero (`0.015625` gives `0.01563`), negative zero is written as `0`, and
+  large values follow JavaScript's digits and exponent notation. It raises
+  `ValueError` for NaN and infinity, which JavaScript would write as text
+  that LightBurn cannot read.
+- Parity fixtures generated from the published TypeScript package
+  (`scripts/generate_number_cases.mjs`): 248 `fmt` inputs, 1,087 rotations,
+  79 composed transforms and 11 `escapeXml` strings, all matched byte for
+  byte.
 - Project scaffold: `pyproject.toml` (hatchling, version read from
   `__init__.py`), `uv.lock`, ruff, mypy strict, pytest with 100% branch
   coverage, and an empty typed package (`py.typed`).

@@ -38,6 +38,16 @@ uv run pytest --cov           # tests; coverage must stay at 100%
 uv build                      # sdist and wheel into dist/
 ```
 
+To rebuild `tests/fixtures/number_cases.json` from the pinned TypeScript
+package (Node 20 or later):
+
+```bash
+npm --prefix scripts ci
+npm --prefix scripts run generate
+```
+
+Never edit fixture files by hand: they are the reference output.
+
 CI (`.github/workflows/ci.yml`) runs the same commands. Actions are
 pinned to commit SHAs with the version in a comment.
 
