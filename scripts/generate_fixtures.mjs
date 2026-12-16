@@ -4,16 +4,19 @@
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
+  assertLbrn2Format,
   bitmapShape,
   createLbrn2Project,
   ellipseShape,
   escapeXml,
+  extractLbrn2Tokens,
   flipYMatrix,
   fmt,
   IDENTITY,
   multiply,
   pathShape,
   rectShape,
+  renderLbrn2File,
   rotation,
   textShape,
   translation,
@@ -59,7 +62,7 @@ const escapeInputs = [
   'a\n\n\r\r\n\nb',
   '&amp; already escaped',
   'tab\there',
-  'café \u{1F600} 中文',
+  'caf\u00e9 \u{1F600} \u4e2d\u6587',
 ];
 
 const cases = {
@@ -145,3 +148,72 @@ writeFixture('shape_cases.json', {
   emptyProject,
 });
 console.log(`shape_cases.json: ${shapeCases.length} shapes, ${projectSteps.length} project steps`);
+
+// Substitution: the format sniff (every whitespace character JavaScript
+// trims, plus some it does not), token extraction and rendering.
+const jsWhitespace = '\t\n\v\f\r \u00a0\u1680\u2000\u2005\u200a\u2028\u2029\u202f\u205f\u3000\ufeff';
+const notJsWhitespace = ['\u001c', '\u001f', '\u0085', '\u200b', '\u180e'];
+const root = '<LightBurnProject></LightBurnProject>';
+const formatInputs = [
+  root,
+  `<?xml version="1.0" encoding="UTF-8"?>\n${root}`,
+  `<?xml version="1.0"?>${root}`,
+  `\ufeff<?xml version="1.0"?>\r\n  ${root}`,
+  `${jsWhitespace}<?xml version="1.0"?>${jsWhitespace}${root}`,
+  ...notJsWhitespace.map((ch) => `${ch}${root}`),
+  ...notJsWhitespace.map((ch) => `<?xml version="1.0"?>${ch}${root}`),
+  '<LightBurnProjectX/>',
+  '<lightburnproject></lightburnproject>',
+  '<?xml version="1.0"?><?xml version="1.0"?><LightBurnProject/>',
+  '<?xml ?>\n<!-- comment --><LightBurnProject/>',
+  '<svg></svg>',
+  'not xml at all',
+  '',
+  '   ',
+];
+const formatCases = formatInputs.map((input) => {
+  try {
+    assertLbrn2Format(input);
+    return { input, valid: true };
+  } catch (error) {
+    return { input, valid: false, message: error.message };
+  }
+});
+
+const extractInputs = [
+  '',
+  '{{Name}} says hello, {{Name}}!',
+  '<Shape Str="{{FirstName}} {{LastName}}"/><Shape Str="{{Date}}{{FirstName}}"/>',
+  '{{}} {{ spaced }} {{a}b}} {{{nested}}} {{x}}}',
+  '{{multi\nline}} {{tab\there}} {{caf\u00e9}} {{\u{1F600}}}',
+  '{single} {{unclosed {{ok}}',
+];
+const extractCases = extractInputs.map((input) => ({ input, tokens: extractLbrn2Tokens(input) }));
+
+const sampleXml = `<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnProject AppVersion="1.0.00" FormatVersion="1">
+  <Shape Type="Text" Str="Hello {{FirstName}} {{LastName}}" />
+  <Shape Type="Text" Str="{{Date}} | {{FirstName}} | {{Missing}}" />
+</LightBurnProject>`;
+const renderCases = [
+  { xml: sampleXml, variables: [{ token: 'FirstName' }, { token: 'LastName' }], values: { FirstName: 'Jane', LastName: 'Smith' } },
+  { xml: sampleXml, variables: [{ token: 'FirstName', defaultValue: 'Guest' }, { token: 'Date', defaultValue: '2026-01-01' }], values: {} },
+  { xml: sampleXml, variables: [{ token: 'FirstName', defaultValue: 'Guest' }], values: { FirstName: '' } },
+  { xml: '{{a}}|{{b}}', variables: [{ token: 'a' }, { token: 'b' }], values: { a: 'see {{b}}', b: 'SECRET' } },
+  { xml: 'a {{n}} b', variables: [{ token: 'n' }], values: { n: "$' $$ $& $` $1 \\1 \\g<0>" } },
+  { xml: '{{price($)}} {{a.b}} {{x|y}} {{[z]}}', variables: [{ token: 'price($)' }, { token: 'a.b' }, { token: 'x|y' }, { token: '[z]' }], values: { 'price($)': '10', 'a.b': 'dot', 'x|y': 'pipe', '[z]': 'bracket' } },
+  { xml: '{{}} {{x}}', variables: [{ token: '' }, { token: 'x', defaultValue: 'X' }], values: {} },
+  { xml: '{{a}} {{z}}', variables: [{ token: 'a' }], values: { a: '1' } },
+  { xml: '{{a}} {{a}}', variables: [{ token: 'a', defaultValue: 'first' }, { token: 'a', defaultValue: 'second' }], values: {} },
+  { xml: '{{a}}{{ab}}', variables: [{ token: 'a' }, { token: 'ab' }], values: { a: 'A', ab: 'AB' } },
+  { xml: '{{multi\nline}} {{caf\u00e9}}', variables: [{ token: 'multi\nline' }, { token: 'caf\u00e9' }], values: { 'multi\nline': 'M', 'caf\u00e9': '\u2615' } },
+  { xml: 'no tokens here', variables: [], values: {} },
+].map((testCase) => ({ ...testCase, output: renderLbrn2File(testCase.xml, testCase.variables, testCase.values) }));
+
+writeFixture('substitution_cases.json', {
+  generatedFrom: cases.generatedFrom,
+  assertFormat: formatCases,
+  extract: extractCases,
+  render: renderCases,
+});
+console.log(`substitution_cases.json: ${formatCases.length} format, ${extractCases.length} extract, ${renderCases.length} render`);

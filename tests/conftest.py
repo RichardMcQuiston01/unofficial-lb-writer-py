@@ -37,3 +37,8 @@ def snake_case_options(options: dict[str, Any] | None) -> dict[str, Any]:
         "ditherMode": "dither_mode",
     }
     return {names[key]: value for key, value in (options or {}).items()}
+
+
+def load_substitution_cases() -> dict[str, Any]:
+    """Load the format, token and render cases generated from TypeScript."""
+    return _load("substitution_cases.json")
