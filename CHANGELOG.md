@@ -8,6 +8,22 @@ uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- `shapes` module: `rect_shape`, `ellipse_shape`, `path_shape`, `text_shape`
+  and `bitmap_shape`. Text and bitmaps un-mirror a reflected transform so
+  they stay readable. Text options are keyword-only arguments
+  (`letter_spacing`, `line_spacing`, `align`).
+- `Lbrn2Project` builder and the `create_lbrn2_project()` factory, with
+  `CutSettingSpec` and `ImageCutSettingSpec` dataclasses. The
+  `add_*cut_setting` methods take a spec or keyword arguments.
+- `Lbrn2Project.write(path)` (Python only): writes UTF-8 without a BOM and
+  with `\n` line endings on every platform, and returns the path.
+- Shape and project fixtures from the TypeScript package: 66 shapes under
+  six transforms (including reflected ones) and a full nine-step project,
+  matched byte for byte.
+- Input checks the TypeScript package does not make: a `bool` or non-`int`
+  cut index and a non-numeric power or speed raise `TypeError`; an unknown
+  `align` or cut type raises `ValueError`. These stop Python values such as
+  `True` or `50.0` from being written as `True` or `50.0`.
 - `matrix` module: `Mat`, `IDENTITY`, `multiply`, `translation`,
   `rotation`, `flip_y_matrix` and `apply_to_point`, ported from the
   TypeScript package.

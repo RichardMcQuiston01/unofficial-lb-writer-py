@@ -1,0 +1,1509 @@
+{
+  "generatedFrom": "@richardmcquiston01/unofficial-lb-writer@0.2.4",
+  "shapes": [
+    {
+      "shape": "rect",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 0,
+      "args": [
+        20,
+        10,
+        2.5
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"0\" W=\"20\" H=\"10\" Cr=\"2.5\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 7,
+      "args": [
+        0.333333,
+        0.000001,
+        0
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"7\" W=\"0.33333\" H=\"0\" Cr=\"0\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "ellipse",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 1,
+      "args": [
+        10,
+        5
+      ],
+      "output": "<Shape Type=\"Ellipse\" CutIndex=\"1\" Rx=\"10\" Ry=\"5\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          0,
+          0,
+          20,
+          0,
+          20,
+          10.25,
+          0,
+          10,
+          -1.5,
+          3.33333333
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"0\" vy=\"0\"/><V vx=\"20\" vy=\"0\"/><V vx=\"20\" vy=\"10.25\"/><V vx=\"0\" vy=\"10\"/><V vx=\"-1.5\" vy=\"3.33333\"/><P T=\"L\" p0=\"0\" p1=\"1\"/><P T=\"L\" p0=\"1\" p1=\"2\"/><P T=\"L\" p0=\"2\" p1=\"3\"/><P T=\"L\" p0=\"3\" p1=\"4\"/></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 2,
+      "args": [
+        []
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"5\" vy=\"5\"/></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Hello",
+        "Arial",
+        8
+      ],
+      "options": null,
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Hello\" Font=\"Arial\" H=\"8\" LS=\"0\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Tom & \"Jerry\"\nline 2",
+        "Times New Roman",
+        8.5
+      ],
+      "options": {
+        "letterSpacing": 0.25,
+        "lineSpacing": 1,
+        "align": "center"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Tom &amp; &quot;Jerry&quot;&#10;line 2\" Font=\"Times New Roman\" H=\"8.5\" LS=\"0.25\" LnS=\"1\" Ah=\"1\" Av=\"1\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "it's <right>",
+        "Font \"Q\" & Co",
+        12.345678
+      ],
+      "options": {
+        "align": "right"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"it&apos;s &lt;right&gt;\" Font=\"Font &quot;Q&quot; &amp; Co\" H=\"12.34568\" LS=\"0\" LnS=\"0\" Ah=\"2\" Av=\"1\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Left",
+        "Arial",
+        3
+      ],
+      "options": {
+        "align": "left",
+        "letterSpacing": -0.5
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Left\" Font=\"Arial\" H=\"3\" LS=\"-0.5\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "bitmap",
+      "matrix": "identity",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "cutIndex": 4,
+      "args": [
+        100,
+        50,
+        "iVBORw0KGgo="
+      ],
+      "output": "<Shape Type=\"Bitmap\" CutIndex=\"4\" W=\"100\" H=\"50\" Gamma=\"1\" Contrast=\"0\" Brightness=\"0\" EnhanceAmount=\"0\" EnhanceRadius=\"0\" EnhanceDenoise=\"0\" File=\"\" SourceHash=\"0\" Data=\"iVBORw0KGgo=\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 0,
+      "args": [
+        20,
+        10,
+        2.5
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"0\" W=\"20\" H=\"10\" Cr=\"2.5\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 7,
+      "args": [
+        0.333333,
+        0.000001,
+        0
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"7\" W=\"0.33333\" H=\"0\" Cr=\"0\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "ellipse",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 1,
+      "args": [
+        10,
+        5
+      ],
+      "output": "<Shape Type=\"Ellipse\" CutIndex=\"1\" Rx=\"10\" Ry=\"5\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          0,
+          0,
+          20,
+          0,
+          20,
+          10.25,
+          0,
+          10,
+          -1.5,
+          3.33333333
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"12.5\" vy=\"7\"/><V vx=\"32.5\" vy=\"7\"/><V vx=\"32.5\" vy=\"17.25\"/><V vx=\"12.5\" vy=\"17\"/><V vx=\"11\" vy=\"10.33333\"/><P T=\"L\" p0=\"0\" p1=\"1\"/><P T=\"L\" p0=\"1\" p1=\"2\"/><P T=\"L\" p0=\"2\" p1=\"3\"/><P T=\"L\" p0=\"3\" p1=\"4\"/></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 2,
+      "args": [
+        []
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"17.5\" vy=\"12\"/></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Hello",
+        "Arial",
+        8
+      ],
+      "options": null,
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Hello\" Font=\"Arial\" H=\"8\" LS=\"0\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Tom & \"Jerry\"\nline 2",
+        "Times New Roman",
+        8.5
+      ],
+      "options": {
+        "letterSpacing": 0.25,
+        "lineSpacing": 1,
+        "align": "center"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Tom &amp; &quot;Jerry&quot;&#10;line 2\" Font=\"Times New Roman\" H=\"8.5\" LS=\"0.25\" LnS=\"1\" Ah=\"1\" Av=\"1\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 3,
+      "args": [
+        "it's <right>",
+        "Font \"Q\" & Co",
+        12.345678
+      ],
+      "options": {
+        "align": "right"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"it&apos;s &lt;right&gt;\" Font=\"Font &quot;Q&quot; &amp; Co\" H=\"12.34568\" LS=\"0\" LnS=\"0\" Ah=\"2\" Av=\"1\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Left",
+        "Arial",
+        3
+      ],
+      "options": {
+        "align": "left",
+        "letterSpacing": -0.5
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Left\" Font=\"Arial\" H=\"3\" LS=\"-0.5\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "bitmap",
+      "matrix": "translated",
+      "m": [
+        1,
+        0,
+        0,
+        1,
+        12.5,
+        7
+      ],
+      "cutIndex": 4,
+      "args": [
+        100,
+        50,
+        "iVBORw0KGgo="
+      ],
+      "output": "<Shape Type=\"Bitmap\" CutIndex=\"4\" W=\"100\" H=\"50\" Gamma=\"1\" Contrast=\"0\" Brightness=\"0\" EnhanceAmount=\"0\" EnhanceRadius=\"0\" EnhanceDenoise=\"0\" File=\"\" SourceHash=\"0\" Data=\"iVBORw0KGgo=\"><XForm>1 0 0 1 12.5 7</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 0,
+      "args": [
+        20,
+        10,
+        2.5
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"0\" W=\"20\" H=\"10\" Cr=\"2.5\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 7,
+      "args": [
+        0.333333,
+        0.000001,
+        0
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"7\" W=\"0.33333\" H=\"0\" Cr=\"0\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "ellipse",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 1,
+      "args": [
+        10,
+        5
+      ],
+      "output": "<Shape Type=\"Ellipse\" CutIndex=\"1\" Rx=\"10\" Ry=\"5\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          0,
+          0,
+          20,
+          0,
+          20,
+          10.25,
+          0,
+          10,
+          -1.5,
+          3.33333333
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"0\" vy=\"0\"/><V vx=\"16.77341\" vy=\"10.89278\"/><V vx=\"11.19086\" vy=\"19.48915\"/><V vx=\"-5.44639\" vy=\"8.38671\"/><V vx=\"-3.07347\" vy=\"1.97861\"/><P T=\"L\" p0=\"0\" p1=\"1\"/><P T=\"L\" p0=\"1\" p1=\"2\"/><P T=\"L\" p0=\"2\" p1=\"3\"/><P T=\"L\" p0=\"3\" p1=\"4\"/></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 2,
+      "args": [
+        []
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"1.47016\" vy=\"6.91655\"/></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Hello",
+        "Arial",
+        8
+      ],
+      "options": null,
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Hello\" Font=\"Arial\" H=\"8\" LS=\"0\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Tom & \"Jerry\"\nline 2",
+        "Times New Roman",
+        8.5
+      ],
+      "options": {
+        "letterSpacing": 0.25,
+        "lineSpacing": 1,
+        "align": "center"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Tom &amp; &quot;Jerry&quot;&#10;line 2\" Font=\"Times New Roman\" H=\"8.5\" LS=\"0.25\" LnS=\"1\" Ah=\"1\" Av=\"1\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "it's <right>",
+        "Font \"Q\" & Co",
+        12.345678
+      ],
+      "options": {
+        "align": "right"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"it&apos;s &lt;right&gt;\" Font=\"Font &quot;Q&quot; &amp; Co\" H=\"12.34568\" LS=\"0\" LnS=\"0\" Ah=\"2\" Av=\"1\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Left",
+        "Arial",
+        3
+      ],
+      "options": {
+        "align": "left",
+        "letterSpacing": -0.5
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Left\" Font=\"Arial\" H=\"3\" LS=\"-0.5\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "bitmap",
+      "matrix": "rotated",
+      "m": [
+        0.838670567945424,
+        0.5446390350150271,
+        -0.5446390350150271,
+        0.838670567945424,
+        0,
+        0
+      ],
+      "cutIndex": 4,
+      "args": [
+        100,
+        50,
+        "iVBORw0KGgo="
+      ],
+      "output": "<Shape Type=\"Bitmap\" CutIndex=\"4\" W=\"100\" H=\"50\" Gamma=\"1\" Contrast=\"0\" Brightness=\"0\" EnhanceAmount=\"0\" EnhanceRadius=\"0\" EnhanceDenoise=\"0\" File=\"\" SourceHash=\"0\" Data=\"iVBORw0KGgo=\"><XForm>0.83867 0.54464 -0.54464 0.83867 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 0,
+      "args": [
+        20,
+        10,
+        2.5
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"0\" W=\"20\" H=\"10\" Cr=\"2.5\"><XForm>1 0 0 -1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 7,
+      "args": [
+        0.333333,
+        0.000001,
+        0
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"7\" W=\"0.33333\" H=\"0\" Cr=\"0\"><XForm>1 0 0 -1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "ellipse",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 1,
+      "args": [
+        10,
+        5
+      ],
+      "output": "<Shape Type=\"Ellipse\" CutIndex=\"1\" Rx=\"10\" Ry=\"5\"><XForm>1 0 0 -1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          0,
+          0,
+          20,
+          0,
+          20,
+          10.25,
+          0,
+          10,
+          -1.5,
+          3.33333333
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"50\" vy=\"40\"/><V vx=\"70\" vy=\"40\"/><V vx=\"70\" vy=\"29.75\"/><V vx=\"50\" vy=\"30\"/><V vx=\"48.5\" vy=\"36.66667\"/><P T=\"L\" p0=\"0\" p1=\"1\"/><P T=\"L\" p0=\"1\" p1=\"2\"/><P T=\"L\" p0=\"2\" p1=\"3\"/><P T=\"L\" p0=\"3\" p1=\"4\"/></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 2,
+      "args": [
+        []
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"55\" vy=\"35\"/></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Hello",
+        "Arial",
+        8
+      ],
+      "options": null,
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Hello\" Font=\"Arial\" H=\"8\" LS=\"0\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>1 0 0 1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Tom & \"Jerry\"\nline 2",
+        "Times New Roman",
+        8.5
+      ],
+      "options": {
+        "letterSpacing": 0.25,
+        "lineSpacing": 1,
+        "align": "center"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Tom &amp; &quot;Jerry&quot;&#10;line 2\" Font=\"Times New Roman\" H=\"8.5\" LS=\"0.25\" LnS=\"1\" Ah=\"1\" Av=\"1\"><XForm>1 0 0 1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 3,
+      "args": [
+        "it's <right>",
+        "Font \"Q\" & Co",
+        12.345678
+      ],
+      "options": {
+        "align": "right"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"it&apos;s &lt;right&gt;\" Font=\"Font &quot;Q&quot; &amp; Co\" H=\"12.34568\" LS=\"0\" LnS=\"0\" Ah=\"2\" Av=\"1\"><XForm>1 0 0 1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Left",
+        "Arial",
+        3
+      ],
+      "options": {
+        "align": "left",
+        "letterSpacing": -0.5
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Left\" Font=\"Arial\" H=\"3\" LS=\"-0.5\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>1 0 0 1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "bitmap",
+      "matrix": "reflected",
+      "m": [
+        1,
+        0,
+        0,
+        -1,
+        50,
+        40
+      ],
+      "cutIndex": 4,
+      "args": [
+        100,
+        50,
+        "iVBORw0KGgo="
+      ],
+      "output": "<Shape Type=\"Bitmap\" CutIndex=\"4\" W=\"100\" H=\"50\" Gamma=\"1\" Contrast=\"0\" Brightness=\"0\" EnhanceAmount=\"0\" EnhanceRadius=\"0\" EnhanceDenoise=\"0\" File=\"\" SourceHash=\"0\" Data=\"iVBORw0KGgo=\"><XForm>1 0 0 1 50 40</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 0,
+      "args": [
+        20,
+        10,
+        2.5
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"0\" W=\"20\" H=\"10\" Cr=\"2.5\"><XForm>0.88701 0.46175 0.46175 -0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 7,
+      "args": [
+        0.333333,
+        0.000001,
+        0
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"7\" W=\"0.33333\" H=\"0\" Cr=\"0\"><XForm>0.88701 0.46175 0.46175 -0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "ellipse",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 1,
+      "args": [
+        10,
+        5
+      ],
+      "output": "<Shape Type=\"Ellipse\" CutIndex=\"1\" Rx=\"10\" Ry=\"5\"><XForm>0.88701 0.46175 0.46175 -0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          0,
+          0,
+          20,
+          0,
+          20,
+          10.25,
+          0,
+          10,
+          -1.5,
+          3.33333333
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"20\" vy=\"70\"/><V vx=\"37.74022\" vy=\"79.23497\"/><V vx=\"42.47314\" vy=\"70.14311\"/><V vx=\"24.61749\" vy=\"61.12989\"/><V vx=\"20.20865\" vy=\"66.35067\"/><P T=\"L\" p0=\"0\" p1=\"1\"/><P T=\"L\" p0=\"1\" p1=\"2\"/><P T=\"L\" p0=\"2\" p1=\"3\"/><P T=\"L\" p0=\"3\" p1=\"4\"/></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 2,
+      "args": [
+        []
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"26.7438\" vy=\"67.87369\"/></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Hello",
+        "Arial",
+        8
+      ],
+      "options": null,
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Hello\" Font=\"Arial\" H=\"8\" LS=\"0\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>0.88701 0.46175 -0.46175 0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Tom & \"Jerry\"\nline 2",
+        "Times New Roman",
+        8.5
+      ],
+      "options": {
+        "letterSpacing": 0.25,
+        "lineSpacing": 1,
+        "align": "center"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Tom &amp; &quot;Jerry&quot;&#10;line 2\" Font=\"Times New Roman\" H=\"8.5\" LS=\"0.25\" LnS=\"1\" Ah=\"1\" Av=\"1\"><XForm>0.88701 0.46175 -0.46175 0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 3,
+      "args": [
+        "it's <right>",
+        "Font \"Q\" & Co",
+        12.345678
+      ],
+      "options": {
+        "align": "right"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"it&apos;s &lt;right&gt;\" Font=\"Font &quot;Q&quot; &amp; Co\" H=\"12.34568\" LS=\"0\" LnS=\"0\" Ah=\"2\" Av=\"1\"><XForm>0.88701 0.46175 -0.46175 0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Left",
+        "Arial",
+        3
+      ],
+      "options": {
+        "align": "left",
+        "letterSpacing": -0.5
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Left\" Font=\"Arial\" H=\"3\" LS=\"-0.5\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>0.88701 0.46175 -0.46175 0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "bitmap",
+      "matrix": "flippedRotated",
+      "m": [
+        0.8870108331782217,
+        0.4617486132350339,
+        0.4617486132350339,
+        -0.8870108331782217,
+        20,
+        70
+      ],
+      "cutIndex": 4,
+      "args": [
+        100,
+        50,
+        "iVBORw0KGgo="
+      ],
+      "output": "<Shape Type=\"Bitmap\" CutIndex=\"4\" W=\"100\" H=\"50\" Gamma=\"1\" Contrast=\"0\" Brightness=\"0\" EnhanceAmount=\"0\" EnhanceRadius=\"0\" EnhanceDenoise=\"0\" File=\"\" SourceHash=\"0\" Data=\"iVBORw0KGgo=\"><XForm>0.88701 0.46175 -0.46175 0.88701 20 70</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 0,
+      "args": [
+        20,
+        10,
+        2.5
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"0\" W=\"20\" H=\"10\" Cr=\"2.5\"><XForm>2 0 0.5 -1.5 -3.25 8</XForm></Shape>"
+    },
+    {
+      "shape": "rect",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 7,
+      "args": [
+        0.333333,
+        0.000001,
+        0
+      ],
+      "output": "<Shape Type=\"Rect\" CutIndex=\"7\" W=\"0.33333\" H=\"0\" Cr=\"0\"><XForm>2 0 0.5 -1.5 -3.25 8</XForm></Shape>"
+    },
+    {
+      "shape": "ellipse",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 1,
+      "args": [
+        10,
+        5
+      ],
+      "output": "<Shape Type=\"Ellipse\" CutIndex=\"1\" Rx=\"10\" Ry=\"5\"><XForm>2 0 0.5 -1.5 -3.25 8</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          0,
+          0,
+          20,
+          0,
+          20,
+          10.25,
+          0,
+          10,
+          -1.5,
+          3.33333333
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"-3.25\" vy=\"8\"/><V vx=\"36.75\" vy=\"8\"/><V vx=\"41.875\" vy=\"-7.375\"/><V vx=\"1.75\" vy=\"-7\"/><V vx=\"-4.58333\" vy=\"3\"/><P T=\"L\" p0=\"0\" p1=\"1\"/><P T=\"L\" p0=\"1\" p1=\"2\"/><P T=\"L\" p0=\"2\" p1=\"3\"/><P T=\"L\" p0=\"3\" p1=\"4\"/></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 2,
+      "args": [
+        []
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm></Shape>"
+    },
+    {
+      "shape": "path",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 2,
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "output": "<Shape Type=\"Path\" CutIndex=\"2\"><XForm>1 0 0 1 0 0</XForm><V vx=\"9.25\" vy=\"0.5\"/></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Hello",
+        "Arial",
+        8
+      ],
+      "options": null,
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Hello\" Font=\"Arial\" H=\"8\" LS=\"0\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>2 0 -0.5 1.5 -3.25 8</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Tom & \"Jerry\"\nline 2",
+        "Times New Roman",
+        8.5
+      ],
+      "options": {
+        "letterSpacing": 0.25,
+        "lineSpacing": 1,
+        "align": "center"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Tom &amp; &quot;Jerry&quot;&#10;line 2\" Font=\"Times New Roman\" H=\"8.5\" LS=\"0.25\" LnS=\"1\" Ah=\"1\" Av=\"1\"><XForm>2 0 -0.5 1.5 -3.25 8</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 3,
+      "args": [
+        "it's <right>",
+        "Font \"Q\" & Co",
+        12.345678
+      ],
+      "options": {
+        "align": "right"
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"it&apos;s &lt;right&gt;\" Font=\"Font &quot;Q&quot; &amp; Co\" H=\"12.34568\" LS=\"0\" LnS=\"0\" Ah=\"2\" Av=\"1\"><XForm>2 0 -0.5 1.5 -3.25 8</XForm></Shape>"
+    },
+    {
+      "shape": "text",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 3,
+      "args": [
+        "Left",
+        "Arial",
+        3
+      ],
+      "options": {
+        "align": "left",
+        "letterSpacing": -0.5
+      },
+      "output": "<Shape Type=\"Text\" CutIndex=\"3\" Str=\"Left\" Font=\"Arial\" H=\"3\" LS=\"-0.5\" LnS=\"0\" Ah=\"0\" Av=\"1\"><XForm>2 0 -0.5 1.5 -3.25 8</XForm></Shape>"
+    },
+    {
+      "shape": "bitmap",
+      "matrix": "scaledReflected",
+      "m": [
+        2,
+        0,
+        0.5,
+        -1.5,
+        -3.25,
+        8
+      ],
+      "cutIndex": 4,
+      "args": [
+        100,
+        50,
+        "iVBORw0KGgo="
+      ],
+      "output": "<Shape Type=\"Bitmap\" CutIndex=\"4\" W=\"100\" H=\"50\" Gamma=\"1\" Contrast=\"0\" Brightness=\"0\" EnhanceAmount=\"0\" EnhanceRadius=\"0\" EnhanceDenoise=\"0\" File=\"\" SourceHash=\"0\" Data=\"iVBORw0KGgo=\"><XForm>2 0 -0.5 1.5 -3.25 8</XForm></Shape>"
+    }
+  ],
+  "project": {
+    "steps": [
+      [
+        "addCutSetting",
+        {
+          "name": "Engrave & \"fill\"",
+          "type": "Scan",
+          "maxPower": 50.5,
+          "speed": 300
+        }
+      ],
+      [
+        "addCutSetting",
+        {
+          "name": "Cut",
+          "type": "Cut",
+          "maxPower": 80,
+          "speed": 10
+        }
+      ],
+      [
+        "addImageCutSetting",
+        null
+      ],
+      [
+        "addImageCutSetting",
+        {
+          "name": "Photo",
+          "maxPower": 35,
+          "speed": 250.75,
+          "ditherMode": "jarvis"
+        }
+      ],
+      [
+        "addRect",
+        [
+          1,
+          [
+            0.7071067811865476,
+            0.7071067811865475,
+            -0.7071067811865475,
+            0.7071067811865476,
+            50,
+            25
+          ],
+          20,
+          10,
+          1
+        ]
+      ],
+      [
+        "addEllipse",
+        [
+          1,
+          [
+            1,
+            0,
+            0,
+            1,
+            10,
+            10
+          ],
+          4,
+          4
+        ]
+      ],
+      [
+        "addPath",
+        [
+          0,
+          [
+            1,
+            0,
+            0,
+            -1,
+            0,
+            100
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            10,
+            10
+          ]
+        ]
+      ],
+      [
+        "addText",
+        [
+          0,
+          [
+            1,
+            0,
+            0,
+            -1,
+            50,
+            90
+          ],
+          "Name: {{FirstName}}\nDate",
+          "Arial",
+          6,
+          {
+            "align": "center",
+            "lineSpacing": 0.5
+          }
+        ]
+      ],
+      [
+        "addBitmap",
+        [
+          2,
+          [
+            1,
+            0,
+            0,
+            -1,
+            50,
+            50
+          ],
+          100,
+          100,
+          "AAAA"
+        ]
+      ]
+    ],
+    "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.4.00\" FormatVersion=\"0\" MaterialHeight=\"0\" MirrorX=\"False\" MirrorY=\"False\">\n<CutSetting type=\"Scan\">\n<index Value=\"0\"/>\n<name Value=\"Engrave &amp; &quot;fill&quot;\"/>\n<maxPower Value=\"50.5\"/>\n<speed Value=\"300\"/>\n</CutSetting>\n<CutSetting type=\"Cut\">\n<index Value=\"1\"/>\n<name Value=\"Cut\"/>\n<maxPower Value=\"80\"/>\n<speed Value=\"10\"/>\n</CutSetting>\n<CutSetting_Img type=\"Image\">\n<index Value=\"2\"/>\n<name Value=\"Image\"/>\n<maxPower Value=\"20\"/>\n<speed Value=\"100\"/>\n<ditherMode Value=\"stucki\"/>\n</CutSetting_Img>\n<CutSetting_Img type=\"Image\">\n<index Value=\"3\"/>\n<name Value=\"Photo\"/>\n<maxPower Value=\"35\"/>\n<speed Value=\"250.75\"/>\n<ditherMode Value=\"jarvis\"/>\n</CutSetting_Img>\n<Shape Type=\"Rect\" CutIndex=\"1\" W=\"20\" H=\"10\" Cr=\"1\"><XForm>0.70711 0.70711 -0.70711 0.70711 50 25</XForm></Shape>\n<Shape Type=\"Ellipse\" CutIndex=\"1\" Rx=\"4\" Ry=\"4\"><XForm>1 0 0 1 10 10</XForm></Shape>\n<Shape Type=\"Path\" CutIndex=\"0\"><XForm>1 0 0 1 0 0</XForm><V vx=\"0\" vy=\"100\"/><V vx=\"10\" vy=\"100\"/><V vx=\"10\" vy=\"90\"/><P T=\"L\" p0=\"0\" p1=\"1\"/><P T=\"L\" p0=\"1\" p1=\"2\"/></Shape>\n<Shape Type=\"Text\" CutIndex=\"0\" Str=\"Name: {{FirstName}}&#10;Date\" Font=\"Arial\" H=\"6\" LS=\"0\" LnS=\"0.5\" Ah=\"1\" Av=\"1\"><XForm>1 0 0 1 50 90</XForm></Shape>\n<Shape Type=\"Bitmap\" CutIndex=\"2\" W=\"100\" H=\"100\" Gamma=\"1\" Contrast=\"0\" Brightness=\"0\" EnhanceAmount=\"0\" EnhanceRadius=\"0\" EnhanceDenoise=\"0\" File=\"\" SourceHash=\"0\" Data=\"AAAA\"><XForm>1 0 0 1 50 50</XForm></Shape>\n</LightBurnProject>"
+  },
+  "emptyProject": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.4.00\" FormatVersion=\"0\" MaterialHeight=\"0\" MirrorX=\"False\" MirrorY=\"False\">\n</LightBurnProject>"
+}
