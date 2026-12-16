@@ -9,8 +9,8 @@ The full plan, with each phase and the checks that mark it done, is in
 | --- | ------------------ | ----------- |
 | 0   | Repo housekeeping  | Done        |
 | 1   | Scaffold           | Done        |
-| 2   | Core modules       | In progress |
-| 3   | Shapes and builder | Not started |
+| 2   | Core modules       | Done        |
+| 3   | Shapes and builder | In progress |
 | 4   | Substitution       | Not started |
 | 5   | Parity             | Not started |
 | 6   | Docs               | Not started |

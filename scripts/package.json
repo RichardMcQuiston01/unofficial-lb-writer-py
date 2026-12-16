@@ -4,7 +4,7 @@
   "description": "Generates test fixtures from the TypeScript package this port must match.",
   "type": "module",
   "scripts": {
-    "generate": "node generate_number_cases.mjs"
+    "generate": "node generate_fixtures.mjs"
   },
   "dependencies": {
     "@richardmcquiston01/unofficial-lb-writer": "0.2.4"

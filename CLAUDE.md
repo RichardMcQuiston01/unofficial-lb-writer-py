@@ -25,7 +25,8 @@ which phase is in progress.
 - `write(path)` and `is_lbrn2_format()` are Python-only additions in 0.1.0.
   Everything else mirrors the TS API in `snake_case`.
 - Functions raise `ValueError` subclasses with messages that name the
-  operation and the bad value, where the TS package throws.
+  operation and the bad value, where the TS package throws. A value of the
+  wrong type (for example `True` as a cut index) raises `TypeError`.
 
 ## Commands
 
@@ -38,8 +39,8 @@ uv run pytest --cov           # tests; coverage must stay at 100%
 uv build                      # sdist and wheel into dist/
 ```
 
-To rebuild `tests/fixtures/number_cases.json` from the pinned TypeScript
-package (Node 20 or later):
+To rebuild `tests/fixtures/*.json` from the pinned TypeScript package
+(Node 20 or later):
 
 ```bash
 npm --prefix scripts ci
