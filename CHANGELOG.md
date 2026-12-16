@@ -8,6 +8,19 @@ uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- `substitution` module: `assert_lbrn2_format`, `extract_lbrn2_tokens`,
+  `render_lbrn2_file` and the `Lbrn2Variable` dataclass, ported from the
+  TypeScript package, plus the Python-only `is_lbrn2_format()`, which
+  returns a `bool`.
+- `Lbrn2FormatError`, a `ValueError` subclass raised by
+  `assert_lbrn2_format`. Its message also shows how the document starts.
+- The format check skips exactly the whitespace JavaScript's `trimStart()`
+  does, so a file that starts with a byte order mark passes, as in
+  TypeScript. Python's own whitespace rules would reject it.
+- Substitution fixtures from the TypeScript package: 23 format checks,
+  6 token extractions and 12 renders, matched exactly.
+- The substitution functions raise `TypeError` for `bytes` (with a hint
+  to decode them) and for non-`str` values.
 - `shapes` module: `rect_shape`, `ellipse_shape`, `path_shape`, `text_shape`
   and `bitmap_shape`. Text and bitmaps un-mirror a reflected transform so
   they stay readable. Text options are keyword-only arguments
