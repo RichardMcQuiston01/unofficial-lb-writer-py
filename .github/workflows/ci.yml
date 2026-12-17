@@ -68,12 +68,38 @@ jobs:
           uv run --isolated --no-project --with dist/*.whl \
             python -c "import unofficial_lb_writer as m; print(m.__version__)"
 
+  parity:
+    name: Fixtures match TypeScript
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+      - run: npm --prefix scripts ci --ignore-scripts
+      - run: npm --prefix scripts run generate
+      # A fixture edited by hand, or left stale after the pinned TypeScript
+      # version changed, shows up here as a difference.
+      - name: Check that the fixtures did not change
+        run: |
+          changes=$(git status --porcelain -- tests/fixtures)
+          if [ -n "$changes" ]; then
+            echo "::error::Fixtures differ from the TypeScript output. Run 'npm --prefix scripts run generate' and commit the result."
+            echo "$changes"
+            git diff --stat -- tests/fixtures
+            exit 1
+          fi
+
   # The main-branch ruleset requires this job by name. It needs every other
   # job, so adding or renaming jobs never changes the required check.
   ci-passed:
     name: CI passed
     if: always()
-    needs: [lint, test, build]
+    needs: [lint, test, build, parity]
     runs-on: ubuntu-latest
     steps:
       - name: Check that every job succeeded

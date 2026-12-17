@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnProject AppVersion="1.4.00" FormatVersion="0" MaterialHeight="0" MirrorX="False" MirrorY="False">
+<CutSetting_Img type="Image">
+<index Value="0"/>
+<name Value="Image"/>
+<maxPower Value="20"/>
+<speed Value="100"/>
+<ditherMode Value="stucki"/>
+</CutSetting_Img>
+<CutSetting_Img type="Image">
+<index Value="1"/>
+<name Value="Grayscale"/>
+<maxPower Value="20"/>
+<speed Value="100"/>
+<ditherMode Value="grayscale"/>
+</CutSetting_Img>
+<CutSetting_Img type="Image">
+<index Value="2"/>
+<name Value="Image"/>
+<maxPower Value="60.5"/>
+<speed Value="100"/>
+<ditherMode Value="stucki"/>
+</CutSetting_Img>
+<CutSetting_Img type="Image">
+<index Value="3"/>
+<name Value="Image"/>
+<maxPower Value="20"/>
+<speed Value="1500"/>
+<ditherMode Value="stucki"/>
+</CutSetting_Img>
+<CutSetting_Img type="Image">
+<index Value="4"/>
+<name Value="Threshold"/>
+<maxPower Value="30"/>
+<speed Value="800"/>
+<ditherMode Value="threshold"/>
+</CutSetting_Img>
+<Shape Type="Bitmap" CutIndex="0" W="25" H="25" Gamma="1" Contrast="0" Brightness="0" EnhanceAmount="0" EnhanceRadius="0" EnhanceDenoise="0" File="" SourceHash="0" Data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="><XForm>1 0 0 1 0 0</XForm></Shape>
+<Shape Type="Bitmap" CutIndex="1" W="25" H="25" Gamma="1" Contrast="0" Brightness="0" EnhanceAmount="0" EnhanceRadius="0" EnhanceDenoise="0" File="" SourceHash="0" Data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="><XForm>1 0 0 1 30 0</XForm></Shape>
+<Shape Type="Bitmap" CutIndex="2" W="25" H="25" Gamma="1" Contrast="0" Brightness="0" EnhanceAmount="0" EnhanceRadius="0" EnhanceDenoise="0" File="" SourceHash="0" Data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="><XForm>1 0 0 1 60 0</XForm></Shape>
+<Shape Type="Bitmap" CutIndex="3" W="25" H="25" Gamma="1" Contrast="0" Brightness="0" EnhanceAmount="0" EnhanceRadius="0" EnhanceDenoise="0" File="" SourceHash="0" Data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="><XForm>1 0 0 1 90 0</XForm></Shape>
+<Shape Type="Bitmap" CutIndex="4" W="25" H="25" Gamma="1" Contrast="0" Brightness="0" EnhanceAmount="0" EnhanceRadius="0" EnhanceDenoise="0" File="" SourceHash="0" Data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="><XForm>1 0 0 1 120 0</XForm></Shape>
+</LightBurnProject>

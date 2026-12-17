@@ -8,6 +8,19 @@ uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- Golden parity tests: `scripts/generate_golden.mjs` builds 13 whole
+  projects with the TypeScript package (name badge, rotated design with a
+  mirrored bitmap, escaping, number edge cases, a filled-in template and
+  more), and `tests/test_parity.py` builds the same projects in Python and
+  compares them byte for byte, including a file saved with `write()`.
+- CI job "Fixtures match TypeScript": it regenerates every fixture from the
+  pinned TypeScript package and fails if any file changed. The `CI passed`
+  gate now needs it.
+- Source files must be ASCII. Ruff now flags non-ASCII names, bidirectional
+  overrides and unescaped control or zero-width characters, and a test
+  fails on any other non-ASCII character in `src`, `tests` or `scripts`.
+  Generated fixtures are exempt.
+- `.gitattributes` keeps `.lbrn2` files byte for byte on every platform.
 - `substitution` module: `assert_lbrn2_format`, `extract_lbrn2_tokens`,
   `render_lbrn2_file` and the `Lbrn2Variable` dataclass, ported from the
   TypeScript package, plus the Python-only `is_lbrn2_format()`, which

@@ -192,7 +192,12 @@ def _image_only_xml() -> str:
 
 def test_write_saves_utf8_without_bom_and_returns_the_path(tmp_path: Path) -> None:
     project = Lbrn2Project()
-    index = project.add_cut_setting(name="Café ☕", type="Cut", max_power=1, speed=1)
+    index = project.add_cut_setting(
+        name="Caf\N{LATIN SMALL LETTER E WITH ACUTE} \N{HOT BEVERAGE}",
+        type="Cut",
+        max_power=1,
+        speed=1,
+    )
     project.add_text(index, IDENTITY, "Line 1\nLine 2", "Arial", 5)
     target = tmp_path / "out.lbrn2"
     written = project.write(target)

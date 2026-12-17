@@ -47,13 +47,19 @@ npm --prefix scripts ci
 npm --prefix scripts run generate
 ```
 
-Never edit fixture files by hand: they are the reference output.
+This writes the JSON cases and the golden `.lbrn2` files in
+`tests/fixtures/golden/`. A new golden scenario needs a matching builder in
+`tests/test_parity.py`. Never edit fixture files by hand: they are the
+reference output. CI regenerates them and fails if anything changed.
 
 CI (`.github/workflows/ci.yml`) runs the same commands. Actions are
 pinned to commit SHAs with the version in a comment.
 
 ## Repository Conventions
 
+- Source files are ASCII. Write other characters as escapes
+  (`"\N{HOT BEVERAGE}"` in Python, `'\u2615'` in JavaScript).
+  `tests/test_package.py` enforces this.
 - Style: follow the `python-style` skill (PEP 8, ruff, 88 columns, full type
   annotations, docstrings on public API).
 - Tests live in `tests/` as `test_<module>.py`. Each TS vitest case has a
