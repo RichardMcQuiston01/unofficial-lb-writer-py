@@ -11,9 +11,9 @@ The full plan, with each phase and the checks that mark it done, is in
 | 1   | Scaffold           | Done        |
 | 2   | Core modules       | Done        |
 | 3   | Shapes and builder | Done        |
-| 4   | Substitution       | In progress |
-| 5   | Parity             | Not started |
-| 6   | Docs               | Not started |
+| 4   | Substitution       | Done        |
+| 5   | Parity             | Done        |
+| 6   | Docs               | In progress |
 | 7   | Release `v0.1.0`   | Not started |
 
 [Back to README](./README.md)

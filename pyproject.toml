@@ -66,6 +66,13 @@ select = [
     "RUF", # ruff-specific
     "D",   # pydocstyle
     "ANN", # flake8-annotations
+    # Invisible and look-alike characters. RUF001-RUF003 (above) catch
+    # look-alikes; these catch non-ASCII names, bidirectional overrides and
+    # unescaped control characters. tests/test_package.py checks the rest.
+    "PLC2401", # non-ASCII name
+    "PLC2403", # non-ASCII import name
+    "PLE2502", # bidirectional Unicode
+    "PLE251",  # unescaped control and zero-width characters
 ]
 
 [tool.ruff.lint.pydocstyle]
