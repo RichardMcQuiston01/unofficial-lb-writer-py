@@ -8,6 +8,14 @@ uses [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- Docs: the README now has an overview, prerequisites, installation, usage
+  and development steps. `API.md` lists every function and class and the
+  differences from TypeScript. `EXAMPLES.md` has six examples, including a
+  badge laid out from the top left and a filled-in template. README links
+  are absolute, so they work on PyPI.
+- `tests/test_docs.py` runs every Python example in the docs and checks
+  that the README has no relative links. `ruff format` also formats the
+  examples.
 - Golden parity tests: `scripts/generate_golden.mjs` builds 13 whole
   projects with the TypeScript package (name badge, rotated design with a
   mirrored bitmap, escaping, number edge cases, a filled-in template and
