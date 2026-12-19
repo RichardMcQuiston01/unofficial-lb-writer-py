@@ -39,6 +39,8 @@ After `dev` is merged into `main` and CI passes there, import the files in `.git
 
 Do this before the first release, and any time the workflow changes.
 
+GitHub lists a workflow, and shows its **Run workflow** button, only when the file is on the default branch (`main`). So `publish.yml` must be merged into `main` before the first dry run. A manual run only uploads to TestPyPI, so merging it first is safe.
+
 1. Open **Actions > Publish > Run workflow**. Pick the branch to build, usually `dev`.
 2. If `testpypi` has a required reviewer, approve the deployment when GitHub asks.
 3. Install from TestPyPI in a clean folder:

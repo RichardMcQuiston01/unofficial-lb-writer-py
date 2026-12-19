@@ -14,6 +14,6 @@ The full plan, with each phase and the checks that mark it done, is in
 | 4   | Substitution       | Done        |
 | 5   | Parity             | Done        |
 | 6   | Docs               | Done        |
-| 7   | Release `v0.1.0`   | In progress |
+| 7   | Release `v0.1.0`   | Done        |
 
 [Back to README](./README.md)

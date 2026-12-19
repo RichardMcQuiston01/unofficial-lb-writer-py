@@ -6,6 +6,13 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- `RELEASING.md` explains that `publish.yml` must be on `main` before the
+  first TestPyPI dry run, because GitHub only lists workflows from the
+  default branch.
+- `ROADMAP.md` marks phase 7 done: 0.1.0 is on PyPI.
+
 ## [0.1.0] - 2026-12-19
 
 First release. It matches version 0.2.4 of the TypeScript package
