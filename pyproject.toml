@@ -1,0 +1,107 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "unofficial-lb-writer"
+dynamic = ["version"]
+description = "Unofficial library for writing LightBurn-compatible (.lbrn2) project files."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "COPYRIGHT"]
+authors = [{ name = "Richard McQuiston" }]
+keywords = ["lightburn", "lbrn2", "laser", "cnc"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Multimedia :: Graphics",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/RichardMcQuiston01/unofficial-lb-writer-py"
+Source = "https://github.com/RichardMcQuiston01/unofficial-lb-writer-py"
+Issues = "https://github.com/RichardMcQuiston01/unofficial-lb-writer-py/issues"
+Changelog = "https://github.com/RichardMcQuiston01/unofficial-lb-writer-py/blob/main/CHANGELOG.md"
+Funding = "https://ko-fi.com/P1V529Z7ZP"
+
+[tool.hatch.version]
+path = "src/unofficial_lb_writer/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src",
+    "tests",
+    "CHANGELOG.md",
+    "README.md",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/unofficial_lb_writer"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "SIM", # flake8-simplify
+    "RUF", # ruff-specific
+    "D",   # pydocstyle
+    "ANN", # flake8-annotations
+    # Invisible and look-alike characters. RUF001-RUF003 (above) catch
+    # look-alikes; these catch non-ASCII names, bidirectional overrides and
+    # unescaped control characters. tests/test_package.py checks the rest.
+    "PLC2401", # non-ASCII name
+    "PLC2403", # non-ASCII import name
+    "PLE2502", # bidirectional Unicode
+    "PLE251",  # unescaped control and zero-width characters
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D", "ANN"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["src", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+
+[tool.coverage.run]
+branch = true
+source = ["unofficial_lb_writer"]
+
+[tool.coverage.report]
+fail_under = 100
+show_missing = true
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.7",
+]

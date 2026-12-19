@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnProject AppVersion="1.4.00" FormatVersion="0" MaterialHeight="0" MirrorX="False" MirrorY="False">
+<CutSetting type="Cut">
+<index Value="0"/>
+<name Value="Cut"/>
+<maxPower Value="75"/>
+<speed Value="12"/>
+</CutSetting>
+<Shape Type="Path" CutIndex="0"><XForm>1 0 0 1 0 0</XForm><V vx="60" vy="30"/><V vx="67.05342" vy="50.2918"/><V vx="88.5317" vy="50.72949"/><V vx="71.41268" vy="63.7082"/><V vx="77.63356" vy="84.27051"/><V vx="60" vy="72"/><V vx="42.36644" vy="84.27051"/><V vx="48.58732" vy="63.7082"/><V vx="31.4683" vy="50.72949"/><V vx="52.94658" vy="50.2918"/><V vx="60" vy="30"/><P T="L" p0="0" p1="1"/><P T="L" p0="1" p1="2"/><P T="L" p0="2" p1="3"/><P T="L" p0="3" p1="4"/><P T="L" p0="4" p1="5"/><P T="L" p0="5" p1="6"/><P T="L" p0="6" p1="7"/><P T="L" p0="7" p1="8"/><P T="L" p0="8" p1="9"/><P T="L" p0="9" p1="10"/></Shape>
+<Shape Type="Path" CutIndex="0"><XForm>1 0 0 1 0 0</XForm><V vx="120" vy="60"/><V vx="149.28888" vy="53.50681"/><V vx="152.53547" vy="68.15125"/><V vx="140.05543" vy="81.16081"/><V vx="123.24659" vy="74.64444"/><V vx="120" vy="60"/><P T="L" p0="0" p1="1"/><P T="L" p0="1" p1="2"/><P T="L" p0="2" p1="3"/><P T="L" p0="3" p1="4"/><P T="L" p0="4" p1="5"/></Shape>
+</LightBurnProject>

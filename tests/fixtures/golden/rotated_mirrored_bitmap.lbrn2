@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnProject AppVersion="1.4.00" FormatVersion="0" MaterialHeight="0" MirrorX="False" MirrorY="False">
+<CutSetting_Img type="Image">
+<index Value="0"/>
+<name Value="Photo"/>
+<maxPower Value="25"/>
+<speed Value="200"/>
+<ditherMode Value="jarvis"/>
+</CutSetting_Img>
+<CutSetting type="Scan">
+<index Value="1"/>
+<name Value="Engrave"/>
+<maxPower Value="40"/>
+<speed Value="350"/>
+</CutSetting>
+<Shape Type="Bitmap" CutIndex="0" W="120" H="80" Gamma="1" Contrast="0" Brightness="0" EnhanceAmount="0" EnhanceRadius="0" EnhanceDenoise="0" File="" SourceHash="0" Data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="><XForm>0.86603 -0.5 0.5 0.86603 150 180</XForm></Shape>
+<Shape Type="Text" CutIndex="1" Str="Mirrored caption" Font="Georgia" H="6" LS="0.3" LnS="0" Ah="1" Av="1"><XForm>0.86603 -0.5 0.5 0.86603 127.5 141.02886</XForm></Shape>
+<Shape Type="Text" CutIndex="1" Str="Left edge" Font="Georgia" H="4" LS="0" LnS="0" Ah="0" Av="1"><XForm>-0.86603 0.5 -0.5 -0.86603 129.19873 243.97114</XForm></Shape>
+<Shape Type="Rect" CutIndex="1" W="124" H="84" Cr="2"><XForm>0.86603 -0.5 -0.5 -0.86603 150 180</XForm></Shape>
+</LightBurnProject>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnProject AppVersion="1.4.00" FormatVersion="0" MaterialHeight="0" MirrorX="False" MirrorY="False">
+<CutSetting_Img type="Image">
+<index Value="0"/>
+<name Value="Image"/>
+<maxPower Value="20"/>
+<speed Value="100"/>
+<ditherMode Value="stucki"/>
+</CutSetting_Img>
+<Shape Type="Bitmap" CutIndex="0" W="100" H="50" Gamma="1" Contrast="0" Brightness="0" EnhanceAmount="0" EnhanceRadius="0" EnhanceDenoise="0" File="" SourceHash="0" Data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="><XForm>1 0 0 1 0 0</XForm></Shape>
+</LightBurnProject>

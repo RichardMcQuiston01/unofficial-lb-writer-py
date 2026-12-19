@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightBurnProject AppVersion="1.4.00" FormatVersion="0" MaterialHeight="0" MirrorX="False" MirrorY="False">
+<CutSetting type="Scan">
+<index Value="0"/>
+<name Value="Engrave"/>
+<maxPower Value="35"/>
+<speed Value="400"/>
+</CutSetting>
+<CutSetting type="Cut">
+<index Value="1"/>
+<name Value="Score"/>
+<maxPower Value="15"/>
+<speed Value="120"/>
+</CutSetting>
+<CutSetting type="Cut">
+<index Value="2"/>
+<name Value="Cut"/>
+<maxPower Value="90"/>
+<speed Value="8"/>
+</CutSetting>
+<Shape Type="Rect" CutIndex="2" W="76" H="51" Cr="4"><XForm>1 0 0 -1 48 164.5</XForm></Shape>
+<Shape Type="Ellipse" CutIndex="2" Rx="2.5" Ry="2.5"><XForm>1 0 0 -1 16 184</XForm></Shape>
+<Shape Type="Ellipse" CutIndex="2" Rx="2.5" Ry="2.5"><XForm>1 0 0 -1 80 184</XForm></Shape>
+<Shape Type="Text" CutIndex="0" Str="Jane Smith&#10;Staff" Font="Montserrat" H="7.5" LS="0" LnS="1.2" Ah="1" Av="1"><XForm>1 0 0 1 48 168</XForm></Shape>
+<Shape Type="Path" CutIndex="1"><XForm>1 0 0 1 0 0</XForm><V vx="14" vy="150"/><V vx="82" vy="150"/><P T="L" p0="0" p1="1"/></Shape>
+<Shape Type="Path" CutIndex="0"><XForm>1 0 0 1 0 0</XForm><V vx="18" vy="160"/><V vx="22" vy="166"/><V vx="26" vy="160"/><V vx="18" vy="160"/><P T="L" p0="0" p1="1"/><P T="L" p0="1" p1="2"/><P T="L" p0="2" p1="3"/></Shape>
+</LightBurnProject>

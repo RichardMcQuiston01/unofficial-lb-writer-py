@@ -1,0 +1,334 @@
+{
+  "generatedFrom": "@richardmcquiston01/unofficial-lb-writer@0.2.4",
+  "assertFormat": [
+    {
+      "input": "<LightBurnProject></LightBurnProject>",
+      "valid": true
+    },
+    {
+      "input": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject></LightBurnProject>",
+      "valid": true
+    },
+    {
+      "input": "<?xml version=\"1.0\"?><LightBurnProject></LightBurnProject>",
+      "valid": true
+    },
+    {
+      "input": "﻿<?xml version=\"1.0\"?>\r\n  <LightBurnProject></LightBurnProject>",
+      "valid": true
+    },
+    {
+      "input": "\t\n\u000b\f\r          　﻿<?xml version=\"1.0\"?>\t\n\u000b\f\r          　﻿<LightBurnProject></LightBurnProject>",
+      "valid": true
+    },
+    {
+      "input": "\u001c<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "\u001f<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "​<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "᠎<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<?xml version=\"1.0\"?>\u001c<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<?xml version=\"1.0\"?>\u001f<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<?xml version=\"1.0\"?><LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<?xml version=\"1.0\"?>​<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<?xml version=\"1.0\"?>᠎<LightBurnProject></LightBurnProject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<LightBurnProjectX/>",
+      "valid": true
+    },
+    {
+      "input": "<lightburnproject></lightburnproject>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<?xml version=\"1.0\"?><?xml version=\"1.0\"?><LightBurnProject/>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<?xml ?>\n<!-- comment --><LightBurnProject/>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "<svg></svg>",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "not xml at all",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    },
+    {
+      "input": "   ",
+      "valid": false,
+      "message": "Not a valid .lbrn2 file: missing <LightBurnProject> root element."
+    }
+  ],
+  "extract": [
+    {
+      "input": "",
+      "tokens": []
+    },
+    {
+      "input": "{{Name}} says hello, {{Name}}!",
+      "tokens": [
+        "Name"
+      ]
+    },
+    {
+      "input": "<Shape Str=\"{{FirstName}} {{LastName}}\"/><Shape Str=\"{{Date}}{{FirstName}}\"/>",
+      "tokens": [
+        "FirstName",
+        "LastName",
+        "Date"
+      ]
+    },
+    {
+      "input": "{{}} {{ spaced }} {{a}b}} {{{nested}}} {{x}}}",
+      "tokens": [
+        " spaced ",
+        "{nested",
+        "x"
+      ]
+    },
+    {
+      "input": "{{multi\nline}} {{tab\there}} {{café}} {{😀}}",
+      "tokens": [
+        "multi\nline",
+        "tab\there",
+        "café",
+        "😀"
+      ]
+    },
+    {
+      "input": "{single} {{unclosed {{ok}}",
+      "tokens": [
+        "unclosed {{ok"
+      ]
+    }
+  ],
+  "render": [
+    {
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.0.00\" FormatVersion=\"1\">\n  <Shape Type=\"Text\" Str=\"Hello {{FirstName}} {{LastName}}\" />\n  <Shape Type=\"Text\" Str=\"{{Date}} | {{FirstName}} | {{Missing}}\" />\n</LightBurnProject>",
+      "variables": [
+        {
+          "token": "FirstName"
+        },
+        {
+          "token": "LastName"
+        }
+      ],
+      "values": {
+        "FirstName": "Jane",
+        "LastName": "Smith"
+      },
+      "output": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.0.00\" FormatVersion=\"1\">\n  <Shape Type=\"Text\" Str=\"Hello Jane Smith\" />\n  <Shape Type=\"Text\" Str=\"{{Date}} | Jane | {{Missing}}\" />\n</LightBurnProject>"
+    },
+    {
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.0.00\" FormatVersion=\"1\">\n  <Shape Type=\"Text\" Str=\"Hello {{FirstName}} {{LastName}}\" />\n  <Shape Type=\"Text\" Str=\"{{Date}} | {{FirstName}} | {{Missing}}\" />\n</LightBurnProject>",
+      "variables": [
+        {
+          "token": "FirstName",
+          "defaultValue": "Guest"
+        },
+        {
+          "token": "Date",
+          "defaultValue": "2026-01-01"
+        }
+      ],
+      "values": {},
+      "output": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.0.00\" FormatVersion=\"1\">\n  <Shape Type=\"Text\" Str=\"Hello Guest {{LastName}}\" />\n  <Shape Type=\"Text\" Str=\"2026-01-01 | Guest | {{Missing}}\" />\n</LightBurnProject>"
+    },
+    {
+      "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.0.00\" FormatVersion=\"1\">\n  <Shape Type=\"Text\" Str=\"Hello {{FirstName}} {{LastName}}\" />\n  <Shape Type=\"Text\" Str=\"{{Date}} | {{FirstName}} | {{Missing}}\" />\n</LightBurnProject>",
+      "variables": [
+        {
+          "token": "FirstName",
+          "defaultValue": "Guest"
+        }
+      ],
+      "values": {
+        "FirstName": ""
+      },
+      "output": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<LightBurnProject AppVersion=\"1.0.00\" FormatVersion=\"1\">\n  <Shape Type=\"Text\" Str=\"Hello  {{LastName}}\" />\n  <Shape Type=\"Text\" Str=\"{{Date}} |  | {{Missing}}\" />\n</LightBurnProject>"
+    },
+    {
+      "xml": "{{a}}|{{b}}",
+      "variables": [
+        {
+          "token": "a"
+        },
+        {
+          "token": "b"
+        }
+      ],
+      "values": {
+        "a": "see {{b}}",
+        "b": "SECRET"
+      },
+      "output": "see {{b}}|SECRET"
+    },
+    {
+      "xml": "a {{n}} b",
+      "variables": [
+        {
+          "token": "n"
+        }
+      ],
+      "values": {
+        "n": "$' $$ $& $` $1 \\1 \\g<0>"
+      },
+      "output": "a $' $$ $& $` $1 \\1 \\g<0> b"
+    },
+    {
+      "xml": "{{price($)}} {{a.b}} {{x|y}} {{[z]}}",
+      "variables": [
+        {
+          "token": "price($)"
+        },
+        {
+          "token": "a.b"
+        },
+        {
+          "token": "x|y"
+        },
+        {
+          "token": "[z]"
+        }
+      ],
+      "values": {
+        "price($)": "10",
+        "a.b": "dot",
+        "x|y": "pipe",
+        "[z]": "bracket"
+      },
+      "output": "10 dot pipe bracket"
+    },
+    {
+      "xml": "{{}} {{x}}",
+      "variables": [
+        {
+          "token": ""
+        },
+        {
+          "token": "x",
+          "defaultValue": "X"
+        }
+      ],
+      "values": {},
+      "output": "{{}} X"
+    },
+    {
+      "xml": "{{a}} {{z}}",
+      "variables": [
+        {
+          "token": "a"
+        }
+      ],
+      "values": {
+        "a": "1"
+      },
+      "output": "1 {{z}}"
+    },
+    {
+      "xml": "{{a}} {{a}}",
+      "variables": [
+        {
+          "token": "a",
+          "defaultValue": "first"
+        },
+        {
+          "token": "a",
+          "defaultValue": "second"
+        }
+      ],
+      "values": {},
+      "output": "second second"
+    },
+    {
+      "xml": "{{a}}{{ab}}",
+      "variables": [
+        {
+          "token": "a"
+        },
+        {
+          "token": "ab"
+        }
+      ],
+      "values": {
+        "a": "A",
+        "ab": "AB"
+      },
+      "output": "AAB"
+    },
+    {
+      "xml": "{{multi\nline}} {{café}}",
+      "variables": [
+        {
+          "token": "multi\nline"
+        },
+        {
+          "token": "café"
+        }
+      ],
+      "values": {
+        "multi\nline": "M",
+        "café": "☕"
+      },
+      "output": "M ☕"
+    },
+    {
+      "xml": "no tokens here",
+      "variables": [],
+      "values": {},
+      "output": "no tokens here"
+    }
+  ]
+}
