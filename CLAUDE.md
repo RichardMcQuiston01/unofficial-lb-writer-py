@@ -52,7 +52,9 @@ This writes the JSON cases and the golden `.lbrn2` files in
 `tests/test_parity.py`. Never edit fixture files by hand: they are the
 reference output. CI regenerates them and fails if anything changed.
 
-CI (`.github/workflows/ci.yml`) runs the same commands. Actions are
+CI (`.github/workflows/ci.yml`) runs the same commands.
+`.github/workflows/publish.yml` publishes a GitHub release to PyPI;
+`RELEASING.md` has the steps. Actions are
 pinned to commit SHAs with the version in a comment.
 
 ## Repository Conventions
