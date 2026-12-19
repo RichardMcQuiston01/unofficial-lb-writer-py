@@ -181,7 +181,7 @@ imports are absolute (`unofficial_lb_writer.xml`). Rename it to
   3. Run the tests against the built wheel.
   4. Publish with `pypa/gh-action-pypi-publish` and **Trusted Publishing
      (OIDC)**: no API token, `id-token: write`, and a GitHub environment
-     `pypi` with required reviewers. Attestations are on by default.
+     `pypi` limited to `v*` tags (required reviewers optional). Attestations are on by default.
 - **First release.** Publish to TestPyPI first, using a separate
   `testpypi` environment. Then do a clean-venv install smoke test, then
   publish to PyPI.

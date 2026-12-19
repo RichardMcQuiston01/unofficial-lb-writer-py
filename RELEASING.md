@@ -24,10 +24,10 @@ Add a trusted publisher on [PyPI](https://pypi.org/manage/account/publishing/) a
 
 In the repository, open **Settings > Environments** and create two environments:
 
-1. `pypi`: add yourself as a required reviewer. Under deployment branches and tags, allow only tags that match `v*`.
-2. `testpypi`: add yourself as a required reviewer.
+1. `pypi`: under deployment branches and tags, allow only tags that match `v*`.
+2. `testpypi`: no settings are needed.
 
-The required reviewer means nothing uploads until you approve it.
+You can also add a required reviewer to each one, so nothing uploads until someone approves it. This is optional. Creating a release is already the step that publishes, and the workflow refuses a bad tag.
 
 ### Rulesets
 
@@ -40,7 +40,7 @@ After `dev` is merged into `main` and CI passes there, import the files in `.git
 Do this before the first release, and any time the workflow changes.
 
 1. Open **Actions > Publish > Run workflow**. Pick the branch to build, usually `dev`.
-2. Approve the `testpypi` deployment when GitHub asks.
+2. If `testpypi` has a required reviewer, approve the deployment when GitHub asks.
 3. Install from TestPyPI in a clean folder:
 
 ```bash
@@ -66,7 +66,7 @@ gh release create v0.1.0 --target main --title "v0.1.0" --notes-file -
 
 Paste the changelog section as the notes, then press Ctrl+D. You can also create the release on the GitHub website.
 
-5. Approve the `pypi` deployment when GitHub asks.
+5. If `pypi` has a required reviewer, approve the deployment when GitHub asks.
 6. Install the new version in a clean folder and import it:
 
 ```bash
