@@ -174,19 +174,21 @@ imports are absolute (`unofficial_lb_writer.xml`). Rename it to
   break on the project page.
 - **Publish workflow.** Runs on `release: published`, mirroring the npm
   workflow:
-  1. Check that the tag matches `__version__`. Fail closed for
-     `workflow_dispatch`.
+  1. Check that the tag matches `__version__`, that it is on `main`, and
+     that `CHANGELOG.md` has the version. A manual `workflow_dispatch` run
+     can only publish to TestPyPI, never to PyPI.
   2. `uv build`, then `twine check dist/*`.
   3. Run the tests against the built wheel.
   4. Publish with `pypa/gh-action-pypi-publish` and **Trusted Publishing
      (OIDC)**: no API token, `id-token: write`, and a GitHub environment
-     `pypi` with required reviewers. Attestations are on by default.
+     `pypi` limited to `v*` tags (required reviewers optional). Attestations are on by default.
 - **First release.** Publish to TestPyPI first, using a separate
   `testpypi` environment. Then do a clean-venv install smoke test, then
   publish to PyPI.
 - **One-time manual setup (owner).** Create a PyPI pending trusted publisher
   for this repo, workflow `publish.yml` and environment `pypi`. Create the
-  `pypi` environment in GitHub. Do the same on TestPyPI.
+  `pypi` environment in GitHub. Do the same on TestPyPI. The steps are in
+  `RELEASING.md`.
 
 [Back to Top](#implementation-plan-unofficial-lb-writer-for-python)
 

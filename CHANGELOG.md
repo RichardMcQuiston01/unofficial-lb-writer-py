@@ -6,8 +6,20 @@ uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-19
+
+First release. It matches version 0.2.4 of the TypeScript package
+`@richardmcquiston01/unofficial-lb-writer` byte for byte.
+
 ### Added
 
+- Publish workflow (`.github/workflows/publish.yml`): a published GitHub
+  release uploads to PyPI, and a manual run uploads to TestPyPI. It uses
+  Trusted Publishing, so no API token is stored. Before it builds, it checks
+  that the tag is `v` plus the package version, that the tag is on `main`,
+  and that this changelog has a section for the version. It runs the full
+  test suite against the built wheel before uploading.
+- `RELEASING.md`, the release checklist.
 - Docs: the README now has an overview, prerequisites, installation, usage
   and development steps. `API.md` lists every function and class and the
   differences from TypeScript. `EXAMPLES.md` has six examples, including a

@@ -27,13 +27,13 @@ It is a port of the TypeScript package [@richardmcquiston01/unofficial-lb-writer
 
 ### Installation
 
-The package is not on the Python Package Index (PyPI) yet. Version 0.1.0 will be the first release. Then you can install it with:
+Install it from the Python Package Index (PyPI):
 
 ```bash
 pip install unofficial-lb-writer
 ```
 
-Until then, install it from GitHub:
+To try the latest changes before they are released, install from GitHub:
 
 ```bash
 pip install "git+https://github.com/RichardMcQuiston01/unofficial-lb-writer-py@dev"
@@ -125,6 +125,7 @@ npm --prefix scripts run generate
 
 - [CHANGELOG.md](https://github.com/RichardMcQuiston01/unofficial-lb-writer-py/blob/main/CHANGELOG.md) lists the changes in each version.
 - [ROADMAP.md](https://github.com/RichardMcQuiston01/unofficial-lb-writer-py/blob/main/ROADMAP.md) shows the status of each phase.
+- [RELEASING.md](https://github.com/RichardMcQuiston01/unofficial-lb-writer-py/blob/main/RELEASING.md) is the checklist for publishing a new version.
 - [PLAN.md](https://github.com/RichardMcQuiston01/unofficial-lb-writer-py/blob/main/PLAN.md) explains how the port was planned and how it stays in step with TypeScript.
 
 [Back to Top](#table-of-contents)
